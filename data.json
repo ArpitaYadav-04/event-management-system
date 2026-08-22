@@ -1,0 +1,17 @@
+{
+  "events": [
+    { "id": 1, "name": "Rooftop Records", "type": "Music", "date": "2026-08-24T19:30", "location": "The Skylark", "registered": 126, "capacity": 180 },
+    { "id": 2, "name": "The Long Lunch", "type": "Food & drink", "date": "2026-08-26T12:00", "location": "Lilia Garden", "registered": 48, "capacity": 60 },
+    { "id": 3, "name": "Designer's Table", "type": "Community", "date": "2026-09-02T18:00", "location": "Studio 14", "registered": 72, "capacity": 100 }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Confirm sound check", "event": "Rooftop Records", "completed": true },
+    { "id": 2, "title": "Approve menu cards", "event": "The Long Lunch", "completed": true },
+    { "id": 3, "title": "Print welcome signage", "event": "Designer's Table", "completed": false }
+  ],
+  "guests": [
+    { "id": 1, "name": "Jordan Lee", "event": "Rooftop Records", "status": "Confirmed" },
+    { "id": 2, "name": "Sam Rivera", "event": "Designer's Table", "status": "Confirmed" },
+    { "id": 3, "name": "Ari Patel", "event": "The Long Lunch", "status": "Payment pending" }
+  ]
+}

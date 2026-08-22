@@ -1,0 +1,14 @@
+{
+  "name": "gatherly-event-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack event operations dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "python api.py",
+    "dev": "python api.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
